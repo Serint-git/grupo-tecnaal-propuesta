@@ -16,4 +16,6 @@ El paquete incluye localmente el video proporcionado por Grupo Tecnaal, optimiza
 
 El video se reproduce automáticamente, sin sonido, en bucle y con una imagen de espera mientras carga. Conserve por separado el archivo original de alta calidad.
 
-Las fotografías de las secciones interiores todavía se cargan desde Internet. En la entrega final deberán sustituirse o descargarse los recursos aprobados por Grupo Tecnaal.
+Las imágenes de las tarjetas "Industria alimentaria" y "Fragancias" ya utilizan archivos proporcionados por Grupo Tecnaal y optimizados localmente para web.
+
+Las fotografías de investigación, químicos aromáticos y calidad todavía se cargan desde Internet. En la entrega final deberán sustituirse o descargarse los recursos aprobados por Grupo Tecnaal.

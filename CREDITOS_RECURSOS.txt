@@ -7,3 +7,9 @@ El archivo fue proporcionado por el cliente para incorporarlo a la propuesta.
 Grupo Tecnaal deberá confirmar internamente que cuenta con las autorizaciones y derechos de uso correspondientes.
 
 La copia incluida fue optimizada para reproducción web. El archivo original de alta calidad debe conservarse por separado como material maestro.
+
+IMÁGENES DE SOLUCIONES PROPORCIONADAS POR GRUPO TECNAAL
+- Industria alimentaria: assets/images/industria-alimentaria.webp
+- Fragancias y perfumería: assets/images/fragancias-perfumeria.webp
+
+Ambas imágenes fueron proporcionadas por el cliente y optimizadas para web. Grupo Tecnaal deberá confirmar internamente que cuenta con las autorizaciones y derechos de uso correspondientes.
