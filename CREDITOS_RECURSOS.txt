@@ -1,8 +1,9 @@
-VIDEO DE PORTADA TEMPORAL
-Descripción: Toma aérea de viñedos en terrazas.
-Autor: Kapaw
-Fuente: Pexels
-Página original: https://www.pexels.com/video/drone-footage-of-a-grape-plantation-on-the-hillside-3585792/
-Condición indicada por la fuente: Free to use.
+VIDEO DE PORTADA PROPORCIONADO POR GRUPO TECNAAL
+Descripción: Recorrido aéreo sobre cultivos.
+Archivo web: assets/video/hero-tecnaal.mp4
+Imagen de carga: assets/images/hero-vinedo.webp
 
-Este recurso es temporal para la propuesta visual V1. Puede sustituirse por el material oficial de Grupo Tecnaal sin modificar la estructura de la página.
+El archivo fue proporcionado por el cliente para incorporarlo a la propuesta.
+Grupo Tecnaal deberá confirmar internamente que cuenta con las autorizaciones y derechos de uso correspondientes.
+
+La copia incluida fue optimizada para reproducción web. El archivo original de alta calidad debe conservarse por separado como material maestro.

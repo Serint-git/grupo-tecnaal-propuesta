@@ -12,6 +12,8 @@ REQUISITOS
 Apache o cualquier servidor web tradicional. No requiere Node.js, base de datos ni instalación de dependencias.
 
 VIDEO DE PORTADA
-El paquete incluye localmente un video de viñedo en assets/video/hero-tecnaal.mp4. No depende de Canva ni de una conexión externa para reproducirse.
+El paquete incluye localmente el video proporcionado por Grupo Tecnaal, optimizado para web, en assets/video/hero-tecnaal.mp4. No depende de Canva ni de una conexión externa para reproducirse.
+
+El video se reproduce automáticamente, sin sonido, en bucle y con una imagen de espera mientras carga. Conserve por separado el archivo original de alta calidad.
 
 Las fotografías de las secciones interiores todavía se cargan desde Internet. En la entrega final deberán sustituirse o descargarse los recursos aprobados por Grupo Tecnaal.
