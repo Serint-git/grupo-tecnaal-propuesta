@@ -12,10 +12,12 @@ REQUISITOS
 Apache o cualquier servidor web tradicional. No requiere Node.js, base de datos ni instalación de dependencias.
 
 VIDEO DE PORTADA
-El paquete incluye localmente el video proporcionado por Grupo Tecnaal, optimizado para web, en assets/video/hero-tecnaal.mp4. No depende de Canva ni de una conexión externa para reproducirse.
+El paquete incluye localmente el nuevo video de introducción proporcionado por Grupo Tecnaal, preparado para inicio rápido en web, en assets/video/hero-tecnaal.mp4. No depende de Canva ni de una conexión externa para reproducirse.
 
 El video se reproduce automáticamente, sin sonido, en bucle y con una imagen de espera mientras carga. Conserve por separado el archivo original de alta calidad.
 
-Las imágenes de las tarjetas "Industria alimentaria" y "Fragancias" ya utilizan archivos proporcionados por Grupo Tecnaal y optimizados localmente para web.
+IMPORTANTE: el archivo recibido está identificado como vista previa y muestra una marca de agua de Shutterstock. Puede utilizarse para validar la dirección visual, pero antes de la publicación definitiva deberá sustituirse por la copia licenciada, sin marca de agua, del mismo recurso.
 
-Las fotografías de investigación, químicos aromáticos y calidad todavía se cargan desde Internet. En la entrega final deberán sustituirse o descargarse los recursos aprobados por Grupo Tecnaal.
+Las imágenes de las tarjetas "Industria alimentaria", "Fragancias" y "Químicos aromáticos" ya utilizan archivos proporcionados por Grupo Tecnaal y optimizados localmente para web.
+
+Las fotografías de investigación y calidad todavía se cargan desde Internet. En la entrega final deberán sustituirse o descargarse los recursos aprobados por Grupo Tecnaal.
